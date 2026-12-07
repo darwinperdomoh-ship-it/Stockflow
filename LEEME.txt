@@ -1,0 +1,5 @@
+1. Crea un repositorio nuevo en github.com (privado o publico).
+2. Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
+3. Ve a la pestana "Actions" -> "Compilar APK" -> espera ~5 min.
+4. Entra a la ejecucion terminada y descarga "StockFlow-apk" (zip con app-debug.apk).
+5. Pasa el .apk al telefono e instalalo (permite "instalar apps desconocidas").

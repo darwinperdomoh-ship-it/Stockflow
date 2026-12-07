@@ -1,0 +1,1 @@
+{ "appId": "com.stockflow.app", "appName": "StockFlow", "webDir": "www", "android": { "allowMixedContent": false } }
